@@ -1,0 +1,38 @@
+======================================================
+     @ayaztafaray - PC FULL TEMIZLIK VE OPTIMIZE
+======================================================
+
+Bu script, Windows sisteminizi yavaslatan gereksiz dosyalari,
+onbellekleri ve artiklari tek tikla temizlemek icin hazirlanmistir.
+
+------------------------------------------------------
+[!] NASIL KULLANILIR?
+------------------------------------------------------
+1. "temizle.bat" dosyasina SAG TIKLAYIN.
+2. "Yonetici Olarak Calistir" secenegine tiklayin.
+3. Islem bitene kadar bekleyin (Ekran bir anlik gidip gelebilir, bu normaldir).
+4. Islem bittiginde herhangi bir tusa basarak kapatin.
+
+------------------------------------------------------
+[+] NELERI TEMIZLER?
+------------------------------------------------------
+- Tum gecici sistem dosyalari (Temp, Prefetch).
+- Cop Kutusu (Tum disklerdeki copleri bosaltir).
+- Windows Update kalintilari ve eski loglar.
+- RAM ve DNS onbellegi (Sistemi rahatlatir).
+- Explorer yenileme (Ikonlarin duzelmesini saglar).
+
+------------------------------------------------------
+[?] GUVENLI MI?
+------------------------------------------------------
+Evet, bu script sadece Windows'un kendi temizleme komutlarini 
+kullanir. Kisisel dosyalariniza (Fotograf, Oyun, Belge vb.) 
+asla dokunmaz. Kodlari incelemek icin dosyaya sag tiklayip 
+"Duzenle" diyebilirsiniz.
+
+------------------------------------------------------
+SOSYAL MEDYA:
+Instagram: @ayaztafaray
+Github: github.com/ayaztafaray
+------------------------------------------------------
+Proje tamamen acik kaynaklidir, istediginiz gibi paylasabilirsiniz.
